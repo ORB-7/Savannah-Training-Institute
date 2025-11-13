@@ -1,0 +1,2 @@
+body { scroll-behavior: smooth; }
+.logo-overlay { box-shadow: 0 6px 20px rgba(0,0,0,0.2); border-radius:8px; background:#fff; padding:6px; }

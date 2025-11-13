@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Savannah Training Institute</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/custom.css">
+<style>
+/* Hero styling */
+.hero { background: url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg') no-repeat center center/cover; height: 80vh; position:relative; }
+.hero .overlay { background-color: rgba(0,0,0,0.45); position:absolute; inset:0; }
+.hero-content { position:relative; z-index:2; }
+.logo-overlay { position:absolute; top:24px; left:24px; z-index:3; width:140px; }
+@media (max-width:768px) { .logo-overlay { width:110px; left:16px; top:16px; } .hero { height:60vh; } }
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm" style="z-index:9999;">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="assets/images/logo.png" alt="Savannah Logo" style="height:44px; object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark" href="#ourTeam">Our Team</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark" href="#blog">Blog</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="assets/images/logo.png" alt="Savannah Logo" style="height:44px; object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown">Pages</a>
+          <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+            <li><a class="dropdown-item" href="#ourTeam">Our Team</a></li>
+            <li><a class="dropdown-item" href="#blog">Blog</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section with floating logo overlay top-left -->
+<section id="home" class="hero relative pt-24">
+
+  <img src="assets/images/logo.png" class="logo-overlay" alt="Savannah Logo">
+  <div class="overlay"></div>
+  <div class="hero-content flex items-center justify-end h-full">
+    <div class="text-white text-right p-8 max-w-2xl" style="margin-right:6vw;">
+      <h1 class="text-5xl font-bold mb-4">Welcome to Savannah Training Institute</h1>
+      <p class="text-xl mb-6">Empowering learners with world-class skills and training</p>
+      <a href="#about" class="bg-blue-500 px-6 py-3 rounded hover:bg-blue-600">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12">About Us</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+      <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg" alt="Instructors teaching" class="rounded shadow">
+      <img src="https://images.pexels.com/photos/1181352/pexels-photo-1181352.jpeg" alt="Students collaborating" class="rounded shadow">
+      <img src="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg" alt="Classroom session" class="rounded shadow">
+    </div>
+    <h3 class="text-2xl font-semibold mb-6">Our Instructors</h3>
+    <p>We have highly experienced instructors passionate about your learning journey.</p>
+  </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="py-20">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12">Courses</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" alt="Web Development" class="w-full h-48 object-cover">
+        <div class="p-4"><h4 class="font-semibold">Web Development</h4><p>Build modern websites and apps from scratch.</p></div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg" alt="Data Science" class="w-full h-48 object-cover">
+        <div class="p-4"><h4 class="font-semibold">Data Science</h4><p>Analyze and visualize data with Python and SQL.</p></div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg" alt="Cybersecurity" class="w-full h-48 object-cover">
+        <div class="p-4"><h4 class="font-semibold">Cybersecurity</h4><p>Learn ethical hacking, network defense, and risk control.</p></div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg" alt="Digital Marketing" class="w-full h-48 object-cover">
+        <div class="p-4"><h4 class="font-semibold">Digital Marketing</h4><p>Master SEO, branding, and social media campaigns.</p></div>
+      </div>
+    </div>
+    <h3 class="text-2xl font-semibold mb-6">Popular Courses</h3>
+    <p class="text-center">Web Development, Data Science, AI, Cloud Computing</p>
+  </div>
+</section>
+
+<!-- Our Team Section -->
+<section id="ourTeam" class="py-20 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12">Our Team</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg" class="rounded-full mb-2" alt="Instructor 1">
+        <h4 class="font-semibold">Instructor 1</h4>
+        <p>Web Dev</p>
+      </div>
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/1181681/pexels-photo-1181681.jpeg" class="rounded-full mb-2" alt="Instructor 2">
+        <h4 class="font-semibold">Instructor 2</h4>
+        <p>Data Science</p>
+      </div>
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/3184403/pexels-photo-3184403.jpeg" class="rounded-full mb-2" alt="Instructor 3">
+        <h4 class="font-semibold">Instructor 3</h4>
+        <p>Cybersecurity</p>
+      </div>
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg" class="rounded-full mb-2" alt="Instructor 4">
+        <h4 class="font-semibold">Instructor 4</h4>
+        <p>Marketing</p>
+      </div>
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/1181371/pexels-photo-1181371.jpeg" class="rounded-full mb-2" alt="Instructor 5">
+        <h4 class="font-semibold">Instructor 5</h4>
+        <p>Cloud</p>
+      </div>
+      <div class="text-center">
+        <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg" class="rounded-full mb-2" alt="Instructor 6">
+        <h4 class="font-semibold">Instructor 6</h4>
+        <p>AI</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Section -->
+<section id="blog" class="py-20">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12">Blog</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" class="w-full h-48 object-cover" alt="Web Development Blog">
+        <div class="p-4"><h4 class="font-semibold">How to Master Web Dev in 30 Days</h4><p>Discover a structured learning plan to build your first full-stack app.</p></div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3184329/pexels-photo-3184329.jpeg" class="w-full h-48 object-cover" alt="Data Science Blog">
+        <div class="p-4"><h4 class="font-semibold">Top 10 Data Tools for Modern Analysts</h4><p>A quick guide to the must-have tools for every data professional.</p></div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/3184632/pexels-photo-3184632.jpeg" class="w-full h-48 object-cover" alt="Cybersecurity Blog">
+        <div class="p-4"><h4 class="font-semibold">Securing the Future: Cyber Safety Tips</h4><p>How to protect your organization from modern-day digital threats.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12">Get in Touch</h2>
+    <div class="max-w-xl mx-auto">
+      <form id="contactForm" method="POST">
+        <input type="text" name="name" placeholder="Name" class="w-full p-3 mb-4 rounded border">
+        <input type="text" name="subject" placeholder="Subject" class="w-full p-3 mb-4 rounded border">
+        <textarea name="message" placeholder="Message" class="w-full p-3 mb-4 rounded border"></textarea>
+        <button type="submit" class="bg-blue-500 px-6 py-3 text-white rounded hover:bg-blue-600">Send Message</button>
+      </form>
+      <div id="formResult" class="mt-4"></div>
+    </div>
+    <div class="mt-12">
+      <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.246637385993!2d35.2586932!3d0.5203602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x178101d548c4b91b%3A0x2de7af992f1a2583!2sEldoret%2C%20Kenya!5e0!3m2!1sen!2ske!4v1730982500000!5m2!1sen!2ske" 
+  width="100%" 
+  height="400" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy">
+</iframe>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-12">
+  <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div>
+      <h4 class="font-bold mb-4">About Us</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-4">Contact Us</h4>
+      <p>123 Main Street, Eldoret, Kenya</p>
+      <p>Phone: +254 722 422 123</p>
+      <p>Email: info@savannahtraining.com</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-4">Follow</h4>
+      <p>Connect with us on social media.</p>
+    </div>
+  </div>
+  <div class="text-center mt-6">&copy; 2025 Savannah Training Institute. All rights reserved. Designed by ORB.</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+// contact form ajax left intentionally for later (contact feature paused)
+$('#contactForm').submit(function(e){ e.preventDefault(); $('#formResult').html('<div class="text-blue-600">Contact form currently disabled.</div>'); });
+</script>
+<script>
+  // Offset scroll position for sticky navbar
+  document.querySelectorAll('a.nav-link[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      const navbarHeight = document.querySelector('.navbar').offsetHeight;
+      const offsetTop = target.getBoundingClientRect().top + window.scrollY - navbarHeight + 10;
+
+      window.scrollTo({
+        top: offsetTop,
+        behavior: 'smooth'
+      });
+    });
+  });
+</script>
+<!-- Back to Top Button -->
+<!-- Back to Top Button -->
+<button id="backToTop" 
+  class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition hidden"
+  aria-label="Back to top">
+  <i class="bi bi-arrow-up-short fs-4"></i>
+</button>
+
+
+<script>
+  // Show or hide the button on scroll
+  const backToTopBtn = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      backToTopBtn.classList.remove('hidden');
+    } else {
+      backToTopBtn.classList.add('hidden');
+    }
+  });
+
+  // Scroll smoothly to top when clicked
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
